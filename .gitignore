@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------
+# Données : JAMAIS de courriels bruts dans le dépôt (feuille de route §4)
+# ---------------------------------------------------------------
+data/*
+!data/.gitkeep
+*.eml
+*.mbox
+*.msg
+*.mbx
+
+# Archives de corpus téléchargées
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.bz2
+
+# Modèles volumineux (seuls les petits modèles peuvent être versionnés)
+models/*
+!models/README.md
+!models/.gitkeep
+
+# ---------------------------------------------------------------
+# Environnement Python
+# ---------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets éventuels
+.env
+*.key
+
+# ---------------------------------------------------------------
+# Éditeurs / OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.gan.bak
