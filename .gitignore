@@ -16,6 +16,9 @@ data/*
 *.7z
 *.bz2
 
+# Articles scientifiques (droit d'auteur : ne pas publier)
+reports/article/
+
 # Modèles volumineux (seuls les petits modèles peuvent être versionnés)
 models/*
 !models/README.md
